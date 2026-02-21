@@ -1,0 +1,139 @@
+.home {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #1b2735, #090a0f);
+    color: #fff;
+    direction: rtl;
+    font-family: system-ui;
+}
+
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.7rem;
+    background: linear-gradient(90deg, #00f5a0, #00d9f5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.intro {
+    max-width: 800px;
+    margin: 25px auto;
+    line-height: 1.9;
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 35px;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #ff6a00, #ee0979);
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+
+}
+
+.languages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 40px 30px 80px;
+}
+
+.card {
+    padding: 25px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.js {
+    border-top: 3px solid #f7df1e;
+}
+
+.react {
+    border-top: 3px solid #61dafb;
+}
+
+.ar {
+    border-top: 3px solid #ffd700;
+}
+
+.en {
+    border-top: 3px solid #00ffab;
+}
+
+.fr {
+    border-top: 3px solid #ff8fa3;
+}
+
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate {
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.hero.animate h1 {
+    animation-delay: 0s;
+}
+
+.hero.animate .intro {
+    animation-delay: 0.2s;
+}
+
+.hero.animate .magic-btn {
+    animation-delay: 0.4s;
+}
+
+.card.js.animate {
+    animation-delay: 0.1s;
+}
+
+.card.react.animate {
+    animation-delay: 0.2s;
+}
+
+.card.ar.animate {
+    animation-delay: 0.3s;
+}
+
+.card.en.animate {
+    animation-delay: 0.4s;
+}
+
+.card.fr.animate {
+    animation-delay: 0.5s;
+}
