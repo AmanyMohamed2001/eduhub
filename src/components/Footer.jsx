@@ -29,9 +29,9 @@ function Footer() {
                     </div>
                 </div>
                 <div className="text-center my-3">
-                    <a href="#" className="text-light mx-3 fs-5"><i className="fab fa-facebook"></i></a>
-                    <a href="#" className="text-light mx-3 fs-5"><i className="fab fa-google"></i> </a>
-                    <a href="#" className="text-light mx-3 fs-5"> <i className="fab fa-github"></i> </a>
+                    <button className="bg-transparent border-0 text-light mx-3 fs-5" onClick={() => window.open('https://facebook.com', '_blank')}><i className="fab fa-facebook"></i></button>
+                    <button className="bg-transparent border-0 text-light mx-3 fs-5" onClick={() => window.open('https://google.com', '_blank')}><i className="fab fa-google"></i></button>
+                    <button className="bg-transparent border-0 text-light mx-3 fs-5" onClick={() => window.open('https://github.com', '_blank')}><i className="fab fa-github"></i></button>
                 </div>
                 <hr className="border-secondary" />
                 <div className="text-center pb-3 small">
